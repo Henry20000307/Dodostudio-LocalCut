@@ -25,3 +25,9 @@ FFmpeg 為獨立的執行檔，LocalCut 以命令列呼叫，不與其連結。�
 標題範本、活動範本（app/recipes）、示範素材與範本預覽（app/demo_media、app/template_previews，以吉祥物與貼圖合成，不含真人）、自動節奏配樂（程式合成）、背景、邊框、原創貼圖與動態塗鴉貼圖（app/stickers/lib/anim/d_*）、音效（程式合成）與 LUT 均為本專案（OpenDodostudio）原創，著作權歸 OpenDodostudio 所有，依 LICENSE 之專有授權條款使用，非開放原始碼。
 
 Noto Emoji Animation 的修改：原始動畫 WebP 縮成 256 px、轉成 VP9 WebM（含透明），並產生縮圖；動畫內容未改。詳見 app/stickers/lib/anim/NOTICE.txt。
+
+## 示範風景素材（CC0 / 公有領域）/ Demo scenery (CC0 / Public Domain)
+
+LocalCut 內附的示範風景照片全部為 CC0 或公有領域（Public Domain），來自 Wikimedia Commons 與 Unsplash，無可辨識人物。此類授權不要求署名，以下為自願標註；完整清單（檔名、授權、來源網址）隨安裝附於 app/demo_scenery/CREDITS.txt。
+
+The bundled demo scenery photographs are all CC0 or Public Domain (sources: Wikimedia Commons, Unsplash), with no identifiable people. These licenses require no attribution; the complete list (filename, license, source URL) ships with the app at app/demo_scenery/CREDITS.txt.

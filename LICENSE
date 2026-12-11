@@ -1,0 +1,54 @@
+LocalCut — 專有軟體授權（Proprietary Software License）
+
+Copyright © 2026 OpenDodostudio. All rights reserved. 保留所有權利。
+
+本軟體（LocalCut，以下稱「本軟體」）及其原始碼、介面設計、原創素材與相關
+文件，為 OpenDodostudio 之財產，受著作權法及國際著作權條約保護。本授權僅
+適用於 OpenDodostudio 自行創作之部分，不及於下述之第三方元件。
+
+1. 授權範圍
+   OpenDodostudio 僅授予您在自己的裝置上，安裝並使用本軟體官方發佈之安裝檔
+   的個人、非專屬、不可轉讓之權利。
+
+2. 限制
+   未經 OpenDodostudio 事前書面同意，您不得：
+   a. 複製、散布、公開傳輸、出租、出借或轉售本軟體或其任何部分；
+   b. 修改、改作、翻譯本軟體，或據以製作衍生著作；
+   c. 進行還原工程、反編譯、反組譯，或以其他方式試圖取得本軟體之原始碼；
+   d. 移除或變更本軟體中的著作權標示、商標或其他專有權利標示。
+
+3. 保留權利
+   本軟體以「授權」方式提供，而非出售。OpenDodostudio 保留未於本授權中明示
+   授予之一切權利。
+
+4. 第三方元件
+   本軟體內附或於執行時下載之第三方元件（詳見 THIRD_PARTY_NOTICES.md），各
+   依其原本之授權條款（例如 MIT、BSD、Apache-2.0、GPL、LGPL、PSF、CC BY、
+   Unicode 等）使用與散布。本專有授權之第 1、2 條不適用於該等第三方元件；
+   就該等元件，其各自之授權條款優先適用，您於該條款允許之範圍內享有相應之
+   權利（包含取得其原始碼之權利）。
+
+5. 免責聲明
+   本軟體以「現狀」提供，不附任何明示或默示之擔保，包括但不限於適售性、
+   特定目的適用性及未侵權之擔保。在法律允許之最大範圍內，OpenDodostudio
+   不就因使用或無法使用本軟體所生之任何直接、間接、附帶或衍生之損害負責。
+
+6. 終止
+   若您違反本授權之任何條款，本授權即自動終止；您應立即停止使用並刪除本
+   軟體之所有副本。
+
+————————————————————————————————————————————————————————————————————————
+
+English summary (the Traditional Chinese text above governs in case of conflict):
+
+LocalCut is proprietary software. Copyright © 2026 OpenDodostudio. All rights
+reserved. You are granted only a personal, non-exclusive, non-transferable
+right to install and use the official released builds on your own devices. No
+copying, distribution, modification, translation, reverse engineering,
+decompilation or derivative works are permitted without the prior written
+consent of OpenDodostudio. This proprietary license covers only the parts
+authored by OpenDodostudio; third-party components bundled with or downloaded
+by the software are used under their own licenses (MIT, BSD, Apache-2.0, GPL,
+LGPL, PSF, CC BY, Unicode, etc.) as listed in THIRD_PARTY_NOTICES.md, and those
+licenses prevail for the respective components. The software is provided "AS
+IS", without warranty of any kind.
